@@ -1,0 +1,3 @@
+<resources>
+    <style name="Theme.Esp32_test" parent="Theme.MaterialComponents.DayNight.NoActionBar" />
+</resources>

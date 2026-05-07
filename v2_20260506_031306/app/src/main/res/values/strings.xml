@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">DriveSafe</string>
+    <string name="use_flashlight">Use ESP32 flashlight</string>
+    <string name="tap_to_play">Tap to play</string>
+    <string name="choose_sound">Choose sound</string>
+    <string name="start_my_journey">Start my journey</string>
+    <string name="eye_open_99">Eyes open: 99%</string>
+    <string name="sleep_timeout">Sleep timeout</string>
+    <string name="camera_preview">Camera preview</string>
+</resources>
